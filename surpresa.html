@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A surpresa!</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>PEGADINHA!</h1>
+
+    <p>Você caiu! 😂</p>
+  <div id="foto"></div>
+  <script>
+const imagem = sessionStorage.getItem("minhaFoto");
+
+if (imagem) {
+    document.getElementById("foto").innerHTML =
+        '<img src="' + imagem + '" width="300">';
+}
+  </script>
+
+</body>
+</html>
