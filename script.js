@@ -1,4 +1,4 @@
-const SUPABASE_URL = https://wvbgwjxaajrjuhpzvreu.supabase.co/rest/v1/
+const SUPABASE_URL = "https://wvbgwjxaajrjuhpzvreu.supabase.co";
 
 const SUPABASE_KEY = sb_publishable_2Z8h8BQJIfF1p-P-ShJqSQ_JuzCsHGU
 const botao = document.getElementById("entrar");
