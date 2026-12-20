@@ -53,6 +53,7 @@ const envio = await fetch(
         method: "POST",
         headers: {
             apikey: SUPABASE_KEY,
+            Authorization: `Bearer ${SUPABASE_KEY}`,
             "Content-Type": "image/jpeg"
         },
         body: arquivo
